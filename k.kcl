@@ -1,6 +1,6 @@
 package {
     name = "office_formula"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1387 K 公式解析求值 (用户界面 / 办公应用)"
