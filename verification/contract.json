@@ -1,0 +1,8 @@
+{
+  "scope": "电子表格公式求值引擎，支持 SUM/AVG/MIN/MAX/DIV 等标准函数并显式捕获 `#DIV/0!` 与未知函数 `#NAME?` 错误。",
+  "domain": "函数编号（SUM/AVG/MIN/MAX/DIV）与三操作数样本共 48 组公式求值验证。",
+  "mutant": [
+    "    if op == 4 {",
+    "    if op == 99 {"
+  ]
+}
