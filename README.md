@@ -1,6 +1,6 @@
 # k-office-formula
 
-K1387 · 公式解析求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1387 · 公式解析求值 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 电子表格公式求值引擎，支持 SUM/AVG/MIN/MAX/DIV 等标准函数并显式捕获 `#DIV/0!` 与未知函数 `#NAME?` 错误。
 
@@ -11,7 +11,7 @@ K1387 · 公式解析求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_formula;`：
 
 ```sh
-k add kense-labs/k-office-formula --version "^0.1.0"
+k add kense-labs/k-office-formula --version "^0.1.1"
 k lock
 k audit
 ```
